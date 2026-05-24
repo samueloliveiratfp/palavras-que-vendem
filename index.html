@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Palavras que Vendem — Guia Mestre de Copywriting</title>
+<meta name="description" content="Domine o copywriting persuasivo e transforme palavras em vendas. 23 capítulos, gatilhos mentais e técnicas profissionais."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --gold:#d4a843;--gold2:#f0c96a;--gold3:#a07830;
+  --bg:#070707;--bg2:#0f0f0f;--bg3:#161616;--bg4:#1c1c1c;
+  --text:#ede8dc;--muted:#8a8070;--border:#222018;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;}
+
+/* ── UTILS ── */
+.serif{font-family:'Playfair Display',serif;}
+.gold{color:var(--gold2);}
+.label{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;}
+.divider{width:48px;height:2px;background:var(--gold3);margin:18px auto;opacity:.7;}
+.divider-l{margin-left:0;}
+section{padding:64px 20px;}
+.wrap{max-width:640px;margin:0 auto;}
+.wrap-wide{max-width:960px;margin:0 auto;}
+
+/* ── BTN ── */
+.btn{
+  display:block;width:100%;text-align:center;
+  background:linear-gradient(135deg,#c9a030,#f0c96a,#c9a030);
+  color:#0a0600;font-family:'Inter',sans-serif;
+  font-size:15px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  padding:20px 24px;border-radius:6px;text-decoration:none;
+  box-shadow:0 4px 28px rgba(212,168,67,.35);
+  transition:all .2s;border:none;cursor:pointer;
+}
+.btn:hover{background:linear-gradient(135deg,#e8b840,#fad870,#e8b840);box-shadow:0 6px 36px rgba(212,168,67,.5);transform:translateY(-2px);}
+.btn-sm{font-size:14px;padding:16px 24px;}
+
+/* ── BAR ── */
+.bar{
+  background:#110d00;border-bottom:1px solid #2a2000;
+  text-align:center;padding:12px 16px;
+  font-size:13px;font-weight:500;color:var(--gold);line-height:1.5;
+}
+.bar b{color:#fff;}
+
+/* ── HERO ── */
+#hero{
+  padding:72px 20px 64px;text-align:center;
+  background:radial-gradient(ellipse 100% 70% at 50% 0%,#1c1400 0%,var(--bg) 65%);
+  border-bottom:1px solid var(--border);
+}
+#hero .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+#hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2rem,8vw,2.8rem);font-weight:700;
+  line-height:1.2;margin-bottom:18px;
+}
+#hero .sub{font-size:17px;color:#a09080;margin-bottom:36px;line-height:1.8;font-weight:400;}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:14px 24px;margin-top:20px;}
+.trust span{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;}
+.trust span::before{content:'✓';color:var(--gold);font-weight:700;}
+.hero-img{margin-top:52px;}
+.hero-img img{width:min(220px,60vw);border-radius:10px;box-shadow:0 20px 60px rgba(212,168,67,.18),0 0 0 1px rgba(212,168,67,.1);}
+
+/* ── PROBLEM ── */
+#problem{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+#problem p{font-size:17px;color:#b0a090;line-height:1.9;margin-bottom:16px;}
+#problem p b{color:var(--text);}
+
+/* ── STATS ── */
+#stats{text-align:center;}
+#stats .desc{font-size:17px;color:#a09080;margin-bottom:40px;line-height:1.9;}
+.stats-row{
+  display:grid;grid-template-columns:1fr 1fr;gap:1px;
+  background:var(--border);border:1px solid var(--border);border-radius:10px;overflow:hidden;
+}
+.stat{background:var(--bg2);padding:28px 16px;text-align:center;}
+.stat-n{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:700;color:var(--gold);line-height:1;}
+.stat-l{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px;}
+
+/* ── CHAPTERS ── */
+#chapters{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+#chapters h2{text-align:center;margin-bottom:8px;}
+.ch-sub{text-align:center;color:var(--muted);font-size:14px;margin-bottom:40px;}
+.ch-grid{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border);border-radius:10px;overflow:hidden;}
+.ch{background:var(--bg3);padding:18px 20px;display:flex;gap:16px;align-items:flex-start;}
+.ch-n{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--gold3);min-width:24px;padding-top:2px;flex-shrink:0;}
+.ch-body h3{font-size:14px;font-weight:600;color:var(--text);margin-bottom:2px;font-family:'Inter',sans-serif;}
+.ch-body p{font-size:12px;color:var(--muted);line-height:1.6;}
+
+/* ── TRANSFORM ── */
+#transform{text-align:center;}
+.tf-list{list-style:none;max-width:480px;margin:0 auto;display:flex;flex-direction:column;gap:14px;}
+.tf-list li{display:flex;align-items:flex-start;gap:12px;text-align:left;font-size:16px;color:#b0a090;}
+.tf-list li::before{content:'◆';color:var(--gold);font-size:10px;flex-shrink:0;margin-top:5px;}
+
+/* ── FOR WHO ── */
+#forwhom{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+#forwhom h2{text-align:center;margin-bottom:36px;}
+.fw-grid{display:flex;flex-direction:column;gap:12px;}
+.fw-card{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:20px;}
+.fw-card .ic{color:var(--gold);margin-bottom:8px;font-size:16px;}
+.fw-card h3{font-size:14px;font-weight:600;margin-bottom:4px;}
+.fw-card p{font-size:13px;color:var(--muted);line-height:1.6;}
+
+/* ── QUOTE ── */
+#quote{text-align:center;padding:72px 24px;background:linear-gradient(180deg,var(--bg) 0%,#100d00 50%,var(--bg) 100%);}
+#quote blockquote{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,5vw,1.8rem);line-height:1.5;font-style:italic;max-width:600px;margin:0 auto;}
+
+/* ── BONUS ── */
+#bonus{border-top:1px solid var(--border);}
+#bonus h2{text-align:center;margin-bottom:8px;}
+.bn-sub{text-align:center;color:var(--muted);font-size:14px;margin-bottom:36px;}
+.bn-grid{display:flex;flex-direction:column;gap:14px;}
+.bn-card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:24px;position:relative;}
+.bn-card::after{content:'★';position:absolute;top:16px;right:18px;color:var(--gold3);font-size:22px;opacity:.4;}
+.bn-num{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:8px;}
+.bn-card h3{font-size:15px;font-weight:600;margin-bottom:4px;}
+.bn-val{font-size:12px;color:var(--muted);margin-bottom:8px;}
+.bn-card p{font-size:13px;color:#9a9080;line-height:1.6;}
+.bn-total{text-align:center;margin-top:28px;padding:20px;background:var(--bg2);border:1px solid var(--border);border-radius:8px;font-size:14px;color:var(--muted);}
+.bn-total b{color:var(--gold2);font-size:18px;}
+
+/* ── DREAM ── */
+#dream{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center;}
+#dream p{font-size:17px;color:#b0a090;line-height:1.9;margin-bottom:16px;}
+
+/* ── OFFER ── */
+#offer{text-align:center;background:radial-gradient(ellipse 100% 80% at 50% 30%,#180f00 0%,var(--bg) 65%);}
+.offer-box{
+  background:var(--bg2);border:1px solid var(--gold3);border-radius:14px;
+  padding:36px 24px;margin-top:36px;
+  box-shadow:0 0 60px rgba(212,168,67,.07);
+}
+.offer-tag{display:inline-block;background:var(--gold);color:#0a0600;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 16px;border-radius:3px;margin-bottom:22px;}
+.offer-box h3{font-family:'Playfair Display',serif;font-size:1.3rem;margin-bottom:24px;line-height:1.3;}
+.offer-list{list-style:none;text-align:left;margin-bottom:28px;}
+.offer-list li{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#c0b0a0;padding:8px 0;border-bottom:1px solid var(--border);}
+.offer-list li:last-child{border:none;}
+.offer-list li::before{content:'✓';color:var(--gold);font-weight:700;flex-shrink:0;margin-top:1px;}
+.price-from{font-size:13px;color:var(--muted);text-decoration:line-through;margin-bottom:2px;}
+.price-lbl{font-size:13px;color:var(--muted);}
+.price-main{font-family:'Playfair Display',serif;font-size:3.8rem;font-weight:700;color:var(--gold2);line-height:1;margin:4px 0;}
+.price-inst{font-size:13px;color:var(--muted);margin-bottom:28px;}
+.sec-row{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 18px;margin-top:16px;font-size:12px;color:var(--muted);}
+
+/* ── GUARANTEE ── */
+#guarantee{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:center;}
+.g-badge{width:76px;height:76px;border-radius:50%;border:2px solid var(--gold3);background:var(--bg3);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 24px;font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--gold);}
+.g-badge span{font-size:10px;color:var(--muted);letter-spacing:.08em;font-family:'Inter',sans-serif;font-weight:400;}
+#guarantee p{font-size:16px;color:#b0a090;line-height:1.9;}
+
+/* ── FAQ ── */
+#faq{border-top:1px solid var(--border);}
+#faq h2{text-align:center;margin-bottom:36px;}
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{width:100%;background:none;border:none;color:var(--text);font-size:15px;font-weight:500;font-family:'Inter',sans-serif;padding:20px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;}
+.faq-q:hover{color:var(--gold2);}
+.faq-ic{color:var(--gold);font-size:22px;flex-shrink:0;transition:transform .2s;line-height:1;}
+.faq-a{font-size:14px;color:var(--muted);line-height:1.8;padding-bottom:20px;display:none;}
+.faq-item.open .faq-a{display:block;}
+.faq-item.open .faq-ic{transform:rotate(45deg);}
+
+/* ── FINAL CTA ── */
+#final{text-align:center;border-top:1px solid var(--border);background:radial-gradient(ellipse 100% 60% at 50% 100%,#180f00 0%,var(--bg) 60%);}
+#final p{font-size:16px;color:var(--muted);margin-bottom:36px;line-height:1.8;}
+#final .small{font-size:12px;color:var(--muted);margin-top:14px;}
+
+/* ── FOOTER ── */
+footer{background:var(--bg2);border-top:1px solid var(--border);text-align:center;padding:32px 20px;font-size:12px;color:var(--muted);line-height:1.9;}
+footer b{color:var(--gold);}
+
+/* ── DESKTOP ── */
+@media(min-width:700px){
+  section{padding:90px 32px;}
+  .fw-grid{grid-template-columns:1fr 1fr;display:grid;}
+  .bn-grid{grid-template-columns:1fr 1fr;display:grid;}
+  .stats-row{grid-template-columns:repeat(4,1fr);}
+  .ch-grid{display:grid;grid-template-columns:1fr 1fr;}
+  .offer-box{max-width:500px;margin-left:auto;margin-right:auto;}
+  .btn{max-width:460px;margin-left:auto;margin-right:auto;display:block;}
+  #hero .sub{font-size:18px;}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">🔥 OFERTA DE LANÇAMENTO — <b>De R$ 297 por apenas R$ 47</b> · Acesso vitalício</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="wrap">
+    <p class="tag">Guia Mestre de Copywriting</p>
+    <h1>O segredo que separa quem vende de <span class="gold">quem só posta.</span></h1>
+    <div class="divider"></div>
+    <p class="sub">Descubra a engenharia por trás dos textos que fazem pessoas tirar o cartão sem pensar duas vezes — mesmo que você nunca tenha escrito uma copy na vida.</p>
+    <a href="https://pay.kiwify.com.br/lo7XrqD" class="btn">QUERO O GUIA POR R$ 47,00</a>
+    <div class="trust">
+      <span>Acesso imediato</span>
+      <span>7 dias de garantia</span>
+      <span>Vitalício</span>
+    </div>
+    <div class="hero-img">
+      <img src="https://palavras-que-vendem.lovable.app/assets/capa-CyY2HLA5.png" alt="Capa do guia Palavras que Vendem"/>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem">
+  <div class="wrap">
+    <span class="label">A verdade incômoda</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.4rem);margin-bottom:18px;">Seu produto não tem problema de tráfego.<br><span class="gold">Tem problema de palavras.</span></h2>
+    <div class="divider divider-l"></div>
+    <p>Você investe em anúncio. Posta todos os dias. Faz reels, carrossel, story. E mesmo assim a venda <b>não vem</b>.</p>
+    <p>O problema raramente é o produto. Quase nunca é o tráfego. É o que está escrito entre o "olá" e o "compre agora".</p>
+    <p><b>As pessoas não compram produtos.</b> Elas compram desejo, emoção e transformação. E isso só nasce das palavras certas.</p>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="wrap">
+    <span class="label" style="text-align:center;">A grande ideia</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.4rem);text-align:center;margin-bottom:16px;">Uma boa história vende mais<br>do que qualquer desconto.</h2>
+    <div class="divider"></div>
+    <p class="desc">Reduzir preço é a saída do amador. Os profissionais aumentam o valor percebido com estrutura narrativa, gatilhos psicológicos e engenharia de decisão que transforma o "vou pensar" em "quero agora".</p>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-n">23</div><div class="stat-l">Capítulos práticos</div></div>
+      <div class="stat"><div class="stat-n">8</div><div class="stat-l">Gatilhos mentais</div></div>
+      <div class="stat"><div class="stat-n">100+</div><div class="stat-l">Headlines prontas</div></div>
+      <div class="stat"><div class="stat-n">+215%</div><div class="stat-l">Em conversão</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTERS -->
+<section id="chapters">
+  <div class="wrap-wide">
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;margin-bottom:8px;">23 capítulos. Zero enrolação.<br><span class="gold">Do gancho ao fechamento.</span></h2>
+    <p class="ch-sub">Cada capítulo foi construído para você aplicar no mesmo dia.</p>
+    <div class="ch-grid">
+      <div class="ch"><div class="ch-n">01</div><div class="ch-body"><h3>O que é Copywriting de Verdade</h3><p>Pare de escrever para impressionar. Comece a escrever para converter.</p></div></div>
+      <div class="ch"><div class="ch-n">02</div><div class="ch-body"><h3>Conheça seu Cliente</h3><p>A pesquisa que faz seu texto parecer escrito dentro da cabeça do cliente.</p></div></div>
+      <div class="ch"><div class="ch-n">03</div><div class="ch-body"><h3>A Estrutura AIDA</h3><p>Atenção, Interesse, Desejo e Ação aplicados com precisão cirúrgica.</p></div></div>
+      <div class="ch"><div class="ch-n">04</div><div class="ch-body"><h3>A Regra do Um</h3><p>Uma ideia, uma persona, uma promessa, um CTA. O fim da copy confusa.</p></div></div>
+      <div class="ch"><div class="ch-n">05</div><div class="ch-body"><h3>O Corpo do Texto</h3><p>A dança entre dor e esperança que conduz ao "sim" inevitável.</p></div></div>
+      <div class="ch"><div class="ch-n">06</div><div class="ch-body"><h3>Marketing de Premissas</h3><p>A técnica que vende sem parecer venda. O abraço de um amigo.</p></div></div>
+      <div class="ch"><div class="ch-n">07</div><div class="ch-body"><h3>Storytelling</h3><p>Histórias que prendem, emocionam e fecham vendas no piloto automático.</p></div></div>
+      <div class="ch"><div class="ch-n">08</div><div class="ch-body"><h3>Elementos Cênicos</h3><p>Como pintar quadros mentais que o leitor não consegue esquecer.</p></div></div>
+      <div class="ch"><div class="ch-n">09</div><div class="ch-body"><h3>Recursos Literários</h3><p>Metáforas, analogias e cadência que elevam qualquer texto.</p></div></div>
+      <div class="ch"><div class="ch-n">10</div><div class="ch-body"><h3>Ganchos</h3><p>Como parar o scroll em 3 segundos com headlines magnéticas.</p></div></div>
+      <div class="ch"><div class="ch-n">11</div><div class="ch-body"><h3>A Técnica do Striptease</h3><p>Esconder para manter o leitor fisgado até o final.</p></div></div>
+      <div class="ch"><div class="ch-n">12</div><div class="ch-body"><h3>A Técnica do But Then</h3><p>Tensão narrativa que torna sua copy impossível de abandonar.</p></div></div>
+      <div class="ch"><div class="ch-n">13</div><div class="ch-body"><h3>Callback</h3><p>A técnica que transforma seu CTA em conclusão óbvia e elegante.</p></div></div>
+      <div class="ch"><div class="ch-n">14</div><div class="ch-body"><h3>Gatilhos Mentais</h3><p>Os 8 gatilhos cerebrais que disparam decisões de compra automáticas.</p></div></div>
+      <div class="ch"><div class="ch-n">15</div><div class="ch-body"><h3>A Equação de Valor</h3><p>A fórmula que faz qualquer oferta parecer barata.</p></div></div>
+      <div class="ch"><div class="ch-n">16</div><div class="ch-body"><h3>Oferta Irresistível</h3><p>Bônus, garantia e ancoragem montados para o cliente não resistir.</p></div></div>
+      <div class="ch"><div class="ch-n">17</div><div class="ch-body"><h3>O CTA</h3><p>Comandos específicos que destravam a ação no momento exato.</p></div></div>
+      <div class="ch"><div class="ch-n">18</div><div class="ch-body"><h3>Níveis de Consciência</h3><p>Fale o idioma certo para cada estágio — frio, morno ou quente.</p></div></div>
+      <div class="ch"><div class="ch-n">19</div><div class="ch-body"><h3>Roteiro de VSL</h3><p>Estrutura comprovada de VSLs que convertem em lançamentos.</p></div></div>
+      <div class="ch"><div class="ch-n">20</div><div class="ch-body"><h3>Copy para Formatos Digitais</h3><p>Ads, e-mails, posts, páginas e DMs com as fórmulas certas.</p></div></div>
+      <div class="ch"><div class="ch-n">21</div><div class="ch-body"><h3>Erros que Destroem uma Copy</h3><p>O que NUNCA fazer — e por que 90% perdem dinheiro com isso.</p></div></div>
+      <div class="ch"><div class="ch-n">22</div><div class="ch-body"><h3>Do Zero à Publicação</h3><p>Do briefing à revisão final: o passo a passo profissional.</p></div></div>
+      <div class="ch"><div class="ch-n">23</div><div class="ch-body"><h3>Checklist do Copywriter</h3><p>O documento que você usa em toda copy antes de publicar.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORM -->
+<section id="transform">
+  <div class="wrap">
+    <span class="label" style="text-align:center;">A transformação</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;margin-bottom:16px;">A copy certa pode mudar<br><span class="gold">completamente suas vendas.</span></h2>
+    <div class="divider"></div>
+    <ul class="tf-list">
+      <li>Headlines que param o scroll em 3 segundos</li>
+      <li>Estrutura AIDA aplicada com precisão cirúrgica</li>
+      <li>Storytelling que transforma leitores em compradores</li>
+      <li>Gatilhos mentais que disparam decisões de compra</li>
+      <li>Ofertas irresistíveis com a Equação de Valor</li>
+      <li>CTAs que convertem sem soar como venda</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOR WHO -->
+<section id="forwhom">
+  <div class="wrap-wide">
+    <span class="label" style="text-align:center;">Pra quem é</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;margin-bottom:32px;">Se você vende qualquer coisa<br>pela internet, <span class="gold">isto é pra você.</span></h2>
+    <div class="fw-grid">
+      <div class="fw-card"><div class="ic">♦</div><h3>Infoprodutores e Experts</h3><p>Que querem parar de competir por preço e construir ofertas premium.</p></div>
+      <div class="fw-card"><div class="ic">♦</div><h3>Afiliados e Gestores de Tráfego</h3><p>Que cansaram de campanhas que dão clique mas não dão venda.</p></div>
+      <div class="fw-card"><div class="ic">♦</div><h3>Donos de Negócio Local</h3><p>Que precisam atrair clientes pelo Instagram e WhatsApp.</p></div>
+      <div class="fw-card"><div class="ic">♦</div><h3>Social Medias e Designers</h3><p>Que querem cobrar mais entregando copy estratégica junto com o visual.</p></div>
+      <div class="fw-card"><div class="ic">♦</div><h3>Freelancers e Copywriters</h3><p>Que querem fechar contratos maiores com argumentação profissional.</p></div>
+      <div class="fw-card"><div class="ic">♦</div><h3>Quem nunca escreveu uma copy</h3><p>Mas sabe que palavras movem dinheiro e quer dominar isso.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section id="quote">
+  <div class="wrap">
+    <div class="divider"></div>
+    <blockquote>Pessoas não compram produtos. Elas compram <span class="gold">desejo, emoção e transformação.</span> Quem entende isso vende. Quem ignora, continua reclamando do algoritmo.</blockquote>
+    <div class="divider"></div>
+  </div>
+</section>
+
+<!-- BONUS -->
+<section id="bonus">
+  <div class="wrap-wide">
+    <span class="label" style="text-align:center;">Bônus exclusivos</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;margin-bottom:8px;">Mais 4 ferramentas prontas<br><span class="gold">que valem mais que o guia.</span></h2>
+    <p class="bn-sub">Incluídas sem custo extra na sua compra hoje.</p>
+    <div class="bn-grid">
+      <div class="bn-card"><div class="bn-num">Bônus #1</div><h3>Swipe File de Headlines</h3><div class="bn-val">Valor: R$ 197</div><p>Mais de 100 headlines testadas e prontas para adaptar a qualquer nicho.</p></div>
+      <div class="bn-card"><div class="bn-num">Bônus #2</div><h3>Banco de Gatilhos Mentais</h3><div class="bn-val">Valor: R$ 147</div><p>Templates dos 8 gatilhos mais poderosos com exemplos reais de cada nicho.</p></div>
+      <div class="bn-card"><div class="bn-num">Bônus #3</div><h3>Roteiro VSL Plug &amp; Play</h3><div class="bn-val">Valor: R$ 297</div><p>Estrutura preenchível de Video Sales Letter usada em lançamentos de 7 dígitos.</p></div>
+      <div class="bn-card"><div class="bn-num">Bônus #4</div><h3>Checklist do Copywriter</h3><div class="bn-val">Valor: R$ 97</div><p>23 pontos para validar qualquer copy antes de publicar. Nunca mais errar.</p></div>
+    </div>
+    <div class="bn-total">Valor total em bônus: <b>R$ 738</b> — incluídos sem custo extra na sua compra hoje.</div>
+  </div>
+</section>
+
+<!-- DREAM -->
+<section id="dream">
+  <div class="wrap">
+    <span class="label" style="text-align:center;">Imagine</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;margin-bottom:20px;">Acordar e ver notificações de venda<br><span class="gold">que chegaram enquanto você dormia.</span></h2>
+    <div class="divider"></div>
+    <p>Não porque você reduziu preço. Não porque pediu pra postar. Porque a copy certa, deixada rodando, vende sozinha — 24 horas por dia.</p>
+    <p>Esse é o nível que esse guia te leva.</p>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="offer">
+  <div class="wrap">
+    <span class="label" style="text-align:center;">Sua decisão de hoje</span>
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.2rem);text-align:center;">Tudo isso por menos<br><span class="gold">do que um almoço.</span></h2>
+    <div class="offer-box">
+      <div class="offer-tag">Oferta de Lançamento</div>
+      <h3>Palavras que Vendem<br>+ 4 Bônus Exclusivos</h3>
+      <ul class="offer-list">
+        <li>Guia completo em PDF (23 capítulos)</li>
+        <li>Swipe File de Headlines (100+)</li>
+        <li>Banco de Gatilhos Mentais</li>
+        <li>Roteiro VSL Plug &amp; Play</li>
+        <li>Checklist do Copywriter Especialista</li>
+        <li>Acesso vitalício + atualizações</li>
+      </ul>
+      <p class="price-from">De R$ 297,00</p>
+      <p class="price-lbl">Por apenas</p>
+      <p class="price-main">R$ 47</p>
+      <p class="price-inst">à vista ou 5x de R$ 10,80</p>
+      <a href="https://pay.kiwify.com.br/lo7XrqD" class="btn">QUERO GARANTIR MINHA VAGA</a>
+      <div class="sec-row">
+        <span>🔒 Compra 100% segura</span>
+        <span>⚡ Acesso imediato</span>
+        <span>🛡 7 dias de garantia</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section id="guarantee">
+  <div class="wrap" style="text-align:center;">
+    <div class="g-badge"><strong>7</strong><span>dias</span></div>
+    <span class="label">Risco zero. A responsabilidade é nossa.</span>
+    <h2 class="serif" style="font-size:clamp(1.6rem,5vw,2rem);margin-bottom:16px;">Garantia incondicional<br><span class="gold">de 7 dias.</span></h2>
+    <div class="divider"></div>
+    <p>Compre, acesse, leia tudo e aplique. Se em 7 dias você sentir que não é pra você, basta enviar um e-mail e devolvemos 100% do valor — sem perguntas, sem burocracia, sem ressentimento.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <span class="label" style="text-align:center;">Perguntas frequentes</span>
+    <h2 class="serif" style="font-size:clamp(1.6rem,5vw,2rem);text-align:center;">Antes de você decidir.</h2>
+    <div style="margin-top:36px;">
+      <div class="faq-item open">
+        <button class="faq-q" onclick="tf(this)">Pra quem é o Palavras que Vendem?<span class="faq-ic">+</span></button>
+        <div class="faq-a">Para infoprodutores, afiliados, gestores de tráfego, social medias, donos de negócio, freelancers e qualquer pessoa que precise vender pela internet — independente do nicho ou nível de experiência.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="tf(this)">Nunca escrevi uma copy. Vou conseguir aplicar?<span class="faq-ic">+</span></button>
+        <div class="faq-a">Sim. O guia foi construído para ser aplicado por qualquer pessoa. Cada capítulo é direto ao ponto, com exemplos práticos que você replica no mesmo dia.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="tf(this)">Quanto tempo tenho de acesso?<span class="faq-ic">+</span></button>
+        <div class="faq-a">Acesso vitalício. Você compra uma vez e tem o material para sempre, incluindo todas as atualizações futuras sem custo adicional.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="tf(this)">Funciona pra qualquer nicho?<span class="faq-ic">+</span></button>
+        <div class="faq-a">Sim. Os princípios de copywriting são baseados em psicologia humana — funcionam para qualquer nicho, produto ou serviço. O guia inclui exemplos práticos em nichos diferentes.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="tf(this)">Tem garantia?<span class="faq-ic">+</span></button>
+        <div class="faq-a">7 dias de garantia incondicional. Se por qualquer motivo você não ficar satisfeito, devolvemos 100% do valor. Sem questionamentos.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="tf(this)">Como recebo o material?<span class="faq-ic">+</span></button>
+        <div class="faq-a">Imediatamente após a confirmação do pagamento. Você recebe um e-mail com o link de acesso em menos de 5 minutos.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="final">
+  <div class="wrap" style="text-align:center;">
+    <h2 class="serif" style="font-size:clamp(1.7rem,6vw,2.4rem);margin-bottom:16px;">O segredo que separa quem vende<br>de quem só posta <span class="gold">está aqui dentro.</span></h2>
+    <div class="divider"></div>
+    <p>Você pode continuar tentando descobrir sozinho — ou pular 5 anos de erros por menos do que um almoço.</p>
+    <a href="https://pay.kiwify.com.br/lo7XrqD" class="btn">QUERO O GUIA POR R$ 47,00</a>
+    <p class="small">Acesso imediato · 7 dias de garantia · Vitalício</p>
+  </div>
+</section>
+
+<footer>
+  <b>Palavras que Vendem</b><br>
+  © 2026 — Todos os direitos reservados.<br>
+  Este produto não garante resultados. Qualquer referência a desempenho não deve ser interpretada como garantia de resultados.
+</footer>
+
+<script>
+function tf(btn){
+  const item=btn.closest('.faq-item');
+  const open=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!open)item.classList.add('open');
+}
+</script>
+</body>
+</html>
